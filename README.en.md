@@ -95,6 +95,9 @@ The app only talks to the API endpoint you configure, and only when you explicit
 - **Canvas alignment guides**: 7 px screen-space snapping while dragging / resizing, blue dashed guides, `Ctrl / ⌘` to suspend
 - **Group containers**: 52 px header, auto-fit, aspect-ratio grid tidy, double-click rename, floating toolbar (download / long-image merge / ungroup)
 - **Large-canvas viewport culling**: at 60+ nodes only nearby cards are mounted; a 300-node canvas mounts 3 cards on first paint, then mounts incrementally while panning
+- **Launcher fixes**: LAN address & auto-open now work under install paths with spaces; `start.bat` reliably opens a visible canvas window
+- **Recommended platform**: FHL replaced by SillyDream (GPT Image 2 / 2.5 / 2.6 and Gemini 3 image models)
+- **SU aerial template**: prompt rewritten as a single-image edit that keeps camera & massing; language button now shows the target language
 
 ## Who it is for
 

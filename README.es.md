@@ -95,6 +95,9 @@ La aplicación solo contacta con la API que configures, y solo cuando llamas exp
 - **Guías de alineación**: imán de 7 px al arrastrar / redimensionar, guías azules discontinuas, `Ctrl / ⌘` para suspenderlas
 - **Contenedores de grupo**: cabecera de 52 px, ajuste automático, orden en cuadrícula según proporción, renombrar con doble clic, barra flotante (descargar / unir en imagen larga / desagrupar)
 - **Culling del lienzo**: a partir de 60 nodos solo se montan las tarjetas cercanas; un lienzo de 300 nodos monta 3 tarjetas en el primer render y las añade al desplazarse
+- **Lanzador corregido**: dirección LAN y apertura del navegador cuando la ruta contiene espacios; `start.bat` ahora abre una ventana visible de forma fiable
+- **Plataforma recomendada**: FHL sustituida por SillyDream (GPT Image 2 / 2.5 / 2.6 y Gemini 3)
+- **Plantilla SU aérea**: prompt reescrito como edición de una sola imagen, conserva cámara y volúmenes; el botón de idioma muestra el idioma de destino
 
 ## Para quién
 

@@ -95,6 +95,9 @@ L'application ne contacte que l'API que vous configurez, et uniquement lorsque v
 - **Repères d'alignement** : aimantation à 7 px lors du déplacement / redimensionnement, guides bleus en pointillés, `Ctrl / ⌘` pour suspendre
 - **Conteneurs de groupe** : en-tête de 52 px, ajustement automatique, rangement en grille selon le ratio, renommage par double-clic, barre flottante (télécharger / fusionner en image longue / dissocier)
 - **Culling de la toile** : à partir de 60 nœuds, seules les cartes proches sont montées ; une toile de 300 nœuds monte 3 cartes au premier rendu, puis les ajoute pendant le déplacement
+- **Lanceur corrigé** : adresse LAN et ouverture auto du navigateur quand le chemin d'installation contient des espaces ; `start.bat` ouvre désormais une fenêtre visible à coup sûr
+- **Plateforme recommandée** : FHL remplacée par SillyDream (GPT Image 2 / 2.5 / 2.6 et Gemini 3)
+- **Modèle SU aérien** : prompt réécrit en édition mono-image, caméra et volumétrie préservées ; le bouton de langue affiche la langue cible
 
 ## Pour qui ?
 
